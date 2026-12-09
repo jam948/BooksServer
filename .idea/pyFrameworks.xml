@@ -2,7 +2,10 @@
 <project version="4">
   <component name="PyFrameworksConfiguration">
     <configurations>
+      <StoredFrameworkConfiguration moduleId="GreetingAPI" />
       <StoredFrameworkConfiguration moduleId="untitled" />
+      <StoredFrameworkConfiguration moduleId="second" />
+      <StoredFrameworkConfiguration moduleId="HttpCalculator" />
     </configurations>
   </component>
 </project>
